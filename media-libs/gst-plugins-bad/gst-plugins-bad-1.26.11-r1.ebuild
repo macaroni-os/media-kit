@@ -118,7 +118,7 @@ src_configure() {
 	else
 	  emesonargs+=( -Dgl=disabled )
 	fi
-	if use aac || use dts || use dvd || use mpeg2enc || use mplex || use faad ; then
+	if use aac || use dts || use dvd || use mpeg2enc || use mplex ; then
 	  emesonargs+=( -Dgpl=enabled )
 	else
 	  emesonargs+=( -Dgpl=disabled )
